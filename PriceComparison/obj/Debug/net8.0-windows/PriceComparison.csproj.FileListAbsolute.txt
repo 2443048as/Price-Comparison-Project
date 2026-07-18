@@ -1,0 +1,126 @@
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\PriceComparison.exe
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\PriceComparison.deps.json
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\PriceComparison.runtimeconfig.json
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\PriceComparison.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\PriceComparison.pdb
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.csproj.AssemblyReference.cache
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.AssemblyInfoInputs.cache
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.AssemblyInfo.cs
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.csproj.CoreCompileInputs.cache
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\obj\Debug\net8.0-windows\PriceCom.614CF967.Up2Date
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\obj\Debug\net8.0-windows\refint\PriceComparison.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.pdb
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.genruntimeconfig.cache
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\obj\Debug\net8.0-windows\ref\PriceComparison.dll
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.UI.Forms.BrowsePage.resources
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.UI.Forms.ProductDetailPage.resources
+C:\Users\asrit\Downloads\PriceComp_Enhanced\PriceCompEnhanced\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.csproj.GenerateResource.cache
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\PriceComparison.exe
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\PriceComparison.deps.json
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\PriceComparison.runtimeconfig.json
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\PriceComparison.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\PriceComparison.pdb
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.csproj.AssemblyReference.cache
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.UI.Forms.BrowsePage.resources
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.UI.Forms.ProductDetailPage.resources
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.csproj.GenerateResource.cache
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.AssemblyInfoInputs.cache
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.AssemblyInfo.cs
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.csproj.CoreCompileInputs.cache
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\obj\Debug\net8.0-windows\PriceCom.614CF967.Up2Date
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\obj\Debug\net8.0-windows\refint\PriceComparison.dll
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.pdb
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\obj\Debug\net8.0-windows\PriceComparison.genruntimeconfig.cache
+C:\Users\asrit\OneDrive\Desktop\GIT HUB PROJECTS\Price Comparison Project\PriceComparison\obj\Debug\net8.0-windows\ref\PriceComparison.dll
